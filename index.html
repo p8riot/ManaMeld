@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="theme-color" content="#17192a">
+    <meta name="description" content="ManaMeld is an unofficial Magic: The Gathering tabletop companion for tracking matches, life and counters, managing decks, and learning rules offline.">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="ManaMeld | Magic: The Gathering Companion">
+    <meta property="og:description" content="Track tabletop matches, build decks, and explore rules and lessons with local browser storage.">
+    <meta name="twitter:card" content="summary">
+    <title>ManaMeld | Magic: The Gathering Companion</title>
+    <link rel="icon" href="icons/mark.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="icons/icon-192.png">
+    <link rel="manifest" href="manifest.webmanifest">
+    <link rel="stylesheet" href="core/p8riot-core.css">
+    <link rel="stylesheet" href="styles/app.css">
+    <script defer src="app-config.js"></script>
+    <script defer src="core/p8riot-core.js"></script>
+    <script defer src="scripts/schema.js"></script>
+    <script defer src="scripts/db.js"></script>
+    <script defer src="scripts/themes.js"></script>
+    <script defer src="scripts/catalog.js"></script>
+    <script defer src="scripts/pwa.js"></script>
+    <script defer src="scripts/match-engine.js"></script>
+    <script defer src="scripts/game-store.js"></script>
+    <script defer src="scripts/game-ui.js"></script>
+    <script defer src="scripts/deck-store.js"></script>
+    <script defer src="scripts/card-provider.js"></script>
+    <script defer src="scripts/deck-ui.js"></script>
+    <script defer src="scripts/learning-content.js"></script>
+    <script defer src="scripts/learning.js"></script>
+    <script defer src="scripts/history.js"></script>
+    <script defer src="scripts/events.js"></script>
+    <script defer src="scripts/recovery.js"></script>
+    <script defer src="scripts/ocr-assets.js"></script>
+    <script defer src="scripts/ocr.js"></script>
+    <script defer src="scripts/scanner.js"></script>
+    <script defer src="scripts/app.js"></script>
+</head>
+<body>
+    <!-- HTML-01: Global shell, persistent status and navigation -->
+    <a class="skip-link" href="#workspace">Skip to content</a>
+    <header class="topbar p8-safe-inline">
+        <a class="brand" href="#home" aria-label="ManaMeld home">
+            <img src="icons/mark.svg" alt="" width="44" height="44">
+            <span><strong>ManaMeld</strong><small>Tabletop companion</small></span>
+        </a>
+        <div class="header-actions">
+            <span id="storage-status" class="status" role="status">Opening storage…</span>
+            <a class="nav-button" href="#settings" aria-label="Settings">Settings</a>
+        </div>
+    </header>
+    <div class="shell p8-safe-inline">
+        <nav class="navigation" aria-label="Main navigation" id="navigation"></nav>
+        <main id="workspace" tabindex="-1">
+            <h1>ManaMeld: Magic: The Gathering Companion</h1>
+            <p>An unofficial tabletop companion for match tracking, life and counters, deck management and offline rules practice.</p>
+            <noscript><p>Enable JavaScript to use the tools and local browser storage. ManaMeld is an independent fan project, not affiliated with Wizards of the Coast.</p></noscript>
+        </main>
+    </div>
+    <aside id="active-match" class="match-return" hidden></aside>
+    <div id="notice" class="notice" role="status" aria-live="polite" hidden></div>
+    <div id="problem" class="problem" role="alert" hidden></div>
+</body>
+</html>
